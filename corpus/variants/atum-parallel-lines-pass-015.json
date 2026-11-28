@@ -1,0 +1,99 @@
+{
+  "schema_version": "0.1.0",
+  "research_pass": "015",
+  "record_type": "secondary_quote_pairs_and_candidate_variation",
+  "date": "2026-11-28",
+  "verification": "secondary_index_only_not_original_audio",
+  "pairs": [
+    {
+      "id": "NK-PAIR-001",
+      "unit": "Zealot",
+      "english": {
+        "asset_id": "Zealot_What05.ogg",
+        "transcript": "We stand as one!"
+      },
+      "khalani_candidate": {
+        "asset_id": "Zealot_What06.ogg",
+        "transcript": "Na Adan Atum!"
+      },
+      "source_id": "NK-SRC-0026",
+      "relationship": "adjacent_response_class_semantic_pair_candidate",
+      "verified_translation": false
+    },
+    {
+      "id": "NK-PAIR-002",
+      "unit": "Aiur Zealot",
+      "english": {
+        "asset_id": "ZealotVoid_What05.ogg",
+        "transcript": "We stand unified!"
+      },
+      "khalani_candidate": {
+        "asset_id": "ZealotVoid_What06.ogg",
+        "transcript": "Na Adan Daelaam!"
+      },
+      "source_id": "NK-SRC-0026",
+      "relationship": "unit_variant_response_replacement_candidate",
+      "verified_translation": false
+    },
+    {
+      "id": "NK-PAIR-003",
+      "unit": "Mothership",
+      "english": {
+        "asset_id": "Mothership_What02.ogg",
+        "transcript": "As all are one.",
+        "human_observation": "NK-LISTEN-0002"
+      },
+      "khalani_candidate": {
+        "asset_id": "Mothership_What03.ogg",
+        "transcript": "Ki nala atum.",
+        "human_observation": "NK-LISTEN-0001"
+      },
+      "source_id": "NK-SRC-0023",
+      "relationship": "adjacent_response_class_semantic_pair_candidate",
+      "verified_translation": false
+    }
+  ],
+  "additional_forms": [
+    {
+      "form": "Uhn ore'ki atum",
+      "source_ids": [
+        "NK-SRC-0023",
+        "NK-SRC-0027"
+      ],
+      "attribution": "High Templar in a unit dialogue compilation; Mothership in a separate fan-language tutorial",
+      "status": "secondary_with_attribution_conflict"
+    },
+    {
+      "form": "Kenala Atuhn",
+      "source_id": "NK-SRC-0028",
+      "status": "historic_fan_transcription_variant",
+      "notes": "Do not assume phonetic identity with Ki nala atum without audio comparison"
+    },
+    {
+      "form": "Uhn orokai atum",
+      "source_id": "NK-SRC-0028",
+      "status": "historic_fan_transcription_variant"
+    }
+  ],
+  "fan_morpheme_hypotheses": [
+    {
+      "source_id": "NK-SRC-0027",
+      "form": "atum",
+      "proposed_meaning": "one/unity",
+      "status": "fan_inference_not_canon"
+    },
+    {
+      "source_id": "NK-SRC-0027",
+      "form": "nala",
+      "proposed_meaning": "all",
+      "status": "fan_inference_not_canon"
+    },
+    {
+      "source_id": "NK-SRC-0027",
+      "form": "ki",
+      "proposed_meaning": "as",
+      "status": "fan_inference_not_canon"
+    }
+  ],
+  "implication": "Second parallel response set supports targeted comparison of atum and Daelaam, but neither equivalence nor individual word meanings are independently proven."
+}
