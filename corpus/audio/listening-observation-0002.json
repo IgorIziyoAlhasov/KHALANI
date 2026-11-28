@@ -22,5 +22,13 @@
     "No verbatim transcription of English words was supplied in this listening observation.",
     "The relationship between Mothership What02 and What03 remains unverified as translation."
   ],
-  "evidence_status": "contributor_perceptual_observation"
+  "evidence_status": "contributor_perceptual_observation",
+  "follow_up": {
+    "recorded_date": "2026-11-28",
+    "raw_user_statement": "En Taro Khala! \nMothership operator is clearly saying: \"As all are one\"",
+    "transcription": "As all are one",
+    "transcription_origin": "contributor's own listening and text report",
+    "confidence_wording": "clearly",
+    "note": "Listener previously encountered the same phrase in the research, so it is not independently blinded. English phrase content confirmed as a listener observation; not an official transcript verification."
+  }
 }
