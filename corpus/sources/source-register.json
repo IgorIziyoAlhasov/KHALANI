@@ -252,6 +252,37 @@
       "url": "https://khalani-language.blogspot.com/2012/03/making-it-fit.html",
       "verification_status": "fan_article_reviewed",
       "notes": "Documents competing Khassar de templari transcriptions. Useful as history of fan analysis, not canonical spelling."
+    },
+    {
+      "id": "NK-SRC-0026",
+      "title": "Protoss Zealot and Aiur Zealot quotation index",
+      "creator": "StarCraft Wiki contributors",
+      "tier": "S3",
+      "type": "secondary_unit_audio_index",
+      "url": "https://starcraft.fandom.com/wiki/StarCraft_II_unit_quotations/Protoss",
+      "verification_status": "search_index_verified",
+      "notes": "Indexes Zealot_What05/06 and ZealotVoid_What05/06 with matching English/Khalani content. Shared page with NK-SRC-0023; do not count as independent source."
+    },
+    {
+      "id": "NK-SRC-0027",
+      "title": "Protoss language tutorial, common words and example sentences (page 2)",
+      "creator": "麦德三世 (attributed), republished by GamerSky",
+      "publication_date": "2015-08-05",
+      "tier": "S4",
+      "type": "fan_morphological_elaboration",
+      "url": "https://www.gamersky.com/handbook/201508/630822_2.shtml",
+      "verification_status": "page_text_directly_read",
+      "notes": "Explicit speculative morpheme glosses atum=one/unity, nala=all, ki=as; attributes Uhn ore'ki atum to Mothership, while independent unit-index results attribute to High Templar. These are fan analysis and potential unit attribution conflict."
+    },
+    {
+      "id": "NK-SRC-0028",
+      "title": "Talk:Khalani — stored phrases and transcription discussion",
+      "creator": "StarCraft Wiki contributors",
+      "tier": "S3",
+      "type": "secondary_transcription_history",
+      "url": "https://starcraft.fandom.com/wiki/Talk:Khalani",
+      "verification_status": "search_index_verified",
+      "notes": "Historical 2010 editor note records 'Kenala Atuhn' and 'Uhn orokai atum', explicitly notes conjectural transcriptions. Primary audio required."
     }
   ]
 }
