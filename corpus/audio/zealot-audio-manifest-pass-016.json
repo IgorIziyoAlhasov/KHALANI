@@ -1,0 +1,90 @@
+{
+  "schema_version": "0.1.0",
+  "record_kind": "contributor_extracted_audio_manifest",
+  "research_pass": "016",
+  "date_logged": "2026-12-08",
+  "source_environment": {
+    "game": "StarCraft II",
+    "game_build": "5.0.17.98745 (previously reported; reconfirmation for this batch pending)",
+    "game_installation_language": "English (previously contributor-confirmed)",
+    "internal_archive_path": null,
+    "extraction_software": null
+  },
+  "copyright_policy": "Only metadata and hashes committed; original audio stays with contributor and in conversation, not mirrored to public GitHub.",
+  "files": [
+    {
+      "filename": "Zealot_What05.ogg",
+      "size_bytes": 22887,
+      "duration_seconds_approx": 2.1095,
+      "sha256": "c7b0cce4dc9c73e1fe51ecd3a1836f720029ad651267b74368dd097aa515757d",
+      "sample_rate_hz": 44100,
+      "channels": 1,
+      "codec": "Ogg Vorbis",
+      "verified": "file bytes readable and decoded successfully",
+      "transcription_status": "not_independently_phonetically_verified",
+      "source_asset_path_status": "unrecorded"
+    },
+    {
+      "filename": "Zealot_What06.ogg",
+      "size_bytes": 26779,
+      "duration_seconds_approx": 2.6446,
+      "sha256": "f386f802d6c478a98722b8fa51f29fb5844c1387076c13c4646af802cbcc15b5",
+      "sample_rate_hz": 44100,
+      "channels": 1,
+      "codec": "Ogg Vorbis",
+      "verified": "file bytes readable and decoded successfully",
+      "transcription_status": "not_independently_phonetically_verified",
+      "source_asset_path_status": "unrecorded"
+    },
+    {
+      "filename": "ZealotVoid_What05.ogg",
+      "size_bytes": 23269,
+      "duration_seconds_approx": 2.2396,
+      "sha256": "3f6be0309c6237457a52edf6f09a5694cd4627ad316b07e0f607dc673825df9f",
+      "sample_rate_hz": 44100,
+      "channels": 1,
+      "codec": "Ogg Vorbis",
+      "verified": "file bytes readable and decoded successfully",
+      "transcription_status": "not_independently_phonetically_verified",
+      "source_asset_path_status": "unrecorded"
+    },
+    {
+      "filename": "ZealotVoid_What06.ogg",
+      "size_bytes": 28223,
+      "duration_seconds_approx": 2.8694,
+      "sha256": "7644b18bd27c36fe29a914de2149221d85f063e8941712e8074251bee6504790",
+      "sample_rate_hz": 44100,
+      "channels": 1,
+      "codec": "Ogg Vorbis",
+      "verified": "file bytes readable and decoded successfully",
+      "transcription_status": "not_independently_phonetically_verified",
+      "source_asset_path_status": "unrecorded"
+    }
+  ],
+  "candidate_pairs": [
+    {
+      "recordings": [
+        "Zealot_What05.ogg",
+        "Zealot_What06.ogg"
+      ],
+      "secondary_claimed_lines": [
+        "We stand as one!",
+        "Na Adan Atum!"
+      ],
+      "relationship": "adjacent_unit_voice_response_not_direct_translation_proven",
+      "source": "corpus/variants/atum-parallel-lines-pass-015.json"
+    },
+    {
+      "recordings": [
+        "ZealotVoid_What05.ogg",
+        "ZealotVoid_What06.ogg"
+      ],
+      "secondary_claimed_lines": [
+        "We stand unified!",
+        "Na Adan Daelaam!"
+      ],
+      "relationship": "adjacent_unit_voice_response_not_direct_translation_proven",
+      "source": "corpus/variants/atum-parallel-lines-pass-015.json"
+    }
+  ]
+}
